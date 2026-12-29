@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 628" font-family="Segoe UI,Arial,sans-serif" fill="#eff6ff">
+<rect width="960" height="628" rx="22" fill="#101d32"/>
+<text x="38" y="51" font-size="32" fill="#eff6ff">From Python to an Ascend kernel</text><text x="40" y="92" font-size="16" fill="#9cbfff">TOOL</text><text x="360" y="92" font-size="16" fill="#9cbfff">INPUT</text><text x="656" y="92" font-size="16" fill="#9cbfff">OUTPUT</text><rect x="28" y="109" width="904" height="60" rx="10" fill="#1d304c"/>
+<text x="40" y="147" font-size="17" fill="#60e5cb">01</text><text x="100" y="147" font-size="21" fill="#60e5cb">PyPTO</text><text x="360" y="147" font-size="20" fill="#eff6ff">Python DSL</text><text x="610" y="147" font-size="24" fill="#60e5cb">→</text><text x="656" y="147" font-size="20" fill="#eff6ff">PTO IR · .pto</text>
+<text x="48" y="185" font-size="20" fill="#60e5cb">↓</text>
+<rect x="28" y="189" width="904" height="60" rx="10" fill="#1d304c"/>
+<text x="40" y="227" font-size="17" fill="#60e5cb">02</text><text x="100" y="227" font-size="21" fill="#60e5cb">PTOAS / MLIR</text><text x="360" y="227" font-size="20" fill="#eff6ff">PTO IR</text><text x="610" y="227" font-size="24" fill="#60e5cb">→</text><text x="656" y="227" font-size="20" fill="#eff6ff">PTO C++ · .cpp</text>
+<text x="48" y="265" font-size="20" fill="#60e5cb">↓</text>
+<rect x="28" y="269" width="904" height="60" rx="10" fill="#1d304c"/>
+<text x="40" y="307" font-size="17" fill="#60e5cb">03</text><text x="100" y="307" font-size="21" fill="#60e5cb">BiSheng / LLVM</text><text x="360" y="307" font-size="20" fill="#eff6ff">C++ + PTO headers</text><text x="610" y="307" font-size="24" fill="#60e5cb">→</text><text x="656" y="307" font-size="20" fill="#eff6ff">Device object · .o</text>
+<text x="48" y="345" font-size="20" fill="#60e5cb">↓</text>
+<rect x="28" y="349" width="904" height="60" rx="10" fill="#1d304c"/>
+<text x="40" y="387" font-size="17" fill="#60e5cb">04</text><text x="100" y="387" font-size="21" fill="#60e5cb">Build &amp; link</text><text x="360" y="387" font-size="20" fill="#eff6ff">Object + host launcher</text><text x="610" y="387" font-size="24" fill="#60e5cb">→</text><text x="656" y="387" font-size="20" fill="#eff6ff">Test executable</text>
+
+<rect x="28" y="429" width="904" height="60" rx="10" fill="#1d304c"/>
+<text x="40" y="467" font-size="17" fill="#9cbfff">05A</text><text x="100" y="467" font-size="21" fill="#9cbfff">CANN simulation</text><text x="360" y="467" font-size="20" fill="#eff6ff">Executable + test data</text><text x="610" y="467" font-size="24" fill="#9cbfff">→</text><text x="656" y="467" font-size="20" fill="#eff6ff">Results + trace</text>
+
+<rect x="28" y="509" width="904" height="60" rx="10" fill="#1d304c"/>
+<text x="40" y="547" font-size="17" fill="#9cbfff">05B</text><text x="100" y="547" font-size="21" fill="#9cbfff">Ascend hardware</text><text x="360" y="547" font-size="20" fill="#eff6ff">Executable + test data</text><text x="610" y="547" font-size="24" fill="#9cbfff">→</text><text x="656" y="547" font-size="20" fill="#eff6ff">Results + timing</text>
+<text x="40" y="607" font-size="18" fill="#9cbfff">05A and 05B are alternative execution targets. Profiling requires a profiler.</text>
+</svg>

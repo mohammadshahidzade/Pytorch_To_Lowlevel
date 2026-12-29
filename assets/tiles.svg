@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 294" font-family="Segoe UI,Arial,sans-serif" fill="#eff6ff">
+<rect width="960" height="294" rx="22" fill="#101d32"/>
+<text x="36" y="43" font-size="27" fill="#eff6ff">One output tile of C = A × B</text><rect x="44" y="68" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="84" y="68" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="124" y="68" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="164" y="68" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="44" y="108" width="36" height="36" rx="4" fill="#60e5cb"/>
+<rect x="84" y="108" width="36" height="36" rx="4" fill="#60e5cb"/>
+<rect x="124" y="108" width="36" height="36" rx="4" fill="#60e5cb"/>
+<rect x="164" y="108" width="36" height="36" rx="4" fill="#60e5cb"/>
+<rect x="44" y="148" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="84" y="148" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="124" y="148" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="164" y="148" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="44" y="188" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="84" y="188" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="124" y="188" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="164" y="188" width="36" height="36" rx="4" fill="#2b415f"/><text x="44" y="263" font-size="20" fill="#eff6ff">A · tile row i</text>
+<rect x="382" y="68" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="422" y="68" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="462" y="68" width="36" height="36" rx="4" fill="#9cbfff"/>
+<rect x="502" y="68" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="382" y="108" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="422" y="108" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="462" y="108" width="36" height="36" rx="4" fill="#9cbfff"/>
+<rect x="502" y="108" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="382" y="148" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="422" y="148" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="462" y="148" width="36" height="36" rx="4" fill="#9cbfff"/>
+<rect x="502" y="148" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="382" y="188" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="422" y="188" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="462" y="188" width="36" height="36" rx="4" fill="#9cbfff"/>
+<rect x="502" y="188" width="36" height="36" rx="4" fill="#2b415f"/><text x="382" y="263" font-size="20" fill="#eff6ff">B · tile column j</text>
+<rect x="720" y="68" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="760" y="68" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="800" y="68" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="840" y="68" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="720" y="108" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="760" y="108" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="800" y="108" width="36" height="36" rx="4" fill="#ffca7b"/>
+<rect x="840" y="108" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="720" y="148" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="760" y="148" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="800" y="148" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="840" y="148" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="720" y="188" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="760" y="188" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="800" y="188" width="36" height="36" rx="4" fill="#2b415f"/>
+<rect x="840" y="188" width="36" height="36" rx="4" fill="#2b415f"/><text x="720" y="263" font-size="20" fill="#eff6ff">C · tile (i, j)</text><text x="279" y="158" font-size="38" fill="#eff6ff">×</text><text x="617" y="158" font-size="38" fill="#eff6ff">=</text>
+</svg>
